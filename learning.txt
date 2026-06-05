@@ -1,0 +1,1693 @@
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ touch tony.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ rm -rf tony.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint:   git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint:   git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/Exploit/Documents/Jarvis/.git/
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ touch tony.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]                                                                                                                                                                                          
+└─$ git status                                                                                                                                                                                                                              
+On branch master                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                            
+No commits yet                                                                                                                                                                                                                              
+                                                                                                                                                                                                                                            
+Changes to be committed:                                                                                                                                                                                                                    
+  (use "git rm --cached <file>..." to unstage)                                                                                                                                                                                              
+        new file:   tony.txt                                                                                                                                                                                                                
+                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                            
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]                                                                                                                                                                                          
+└─$ git rm --cached tony.txt                                                                                                                                                                                                                
+rm 'tony.txt'                                                                                                                                                                                                                               
+                                                                                                                                                                                                                                            
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]                                                                                                                                                                                          
+└─$ git status                                                                                                                                                                                                                              
+On branch master                                                                                                                                                                                                                            
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git rm --cached tony.txt                                                                                                                                                                                                                
+rm 'tony.txt'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi tony.txt                                                                                                                                                                                                                             
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi tony.txt                                                                                                                                                                                                                             
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   tony.txt
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git restore tony.txt                                                                                                                                                                                                                    
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi tony.txt                                                                                                                                                                                                                             
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man.....!
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   tony.txt
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git reflog                                                                                                                                                                                                                              
+fatal: your current branch 'master' does not have any commits yet
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt
+I am Iron Man.....!
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git restore tony.txt                                                                                                                                                                                                                    
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git restore tony.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man.....!
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git rm --cached tony.txt
+rm 'tony.txt'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man.....!
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ touch Avengers.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        Avengers.txt
+        tony.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi Avengers.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat Avengers.txt                                                                                                                                                                                                                        
+Avengers Assembles
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        Avengers.txt
+        tony.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add Avengers.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Avengers.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi Avengers.txt                                                                                                                                                                                                                         
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Avengers.txt
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   Avengers.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git restore Avengers.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat Avengers.txt
+Avengers Assembles
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi Avengers.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Avengers.txt
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   Avengers.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git restore Avengers.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat Avengers.txt
+Avengers Assembles
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git fsck --lost-found                                                                                                                                                                                                                   
+Checking ref database: 100% (1/1), done.
+Checking object directories: 100% (256/256), done.
+notice: HEAD points to an unborn branch (master)
+notice: No default references
+dangling blob e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+dangling blob 8a48a140364dbcec1e7cb6080ecd596675912a5a
+dangling blob af98ba4ee1ff5e71dff98ca68457696a9621a42d
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git cat-file -p e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git cat-file -p 8a48a140364dbcec1e7cb6080ecd596675912a5a
+I am Iron Man.....!
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git cat-file -p af98ba4ee1ff5e71dff98ca68457696a9621a42d
+I am Iron Man
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat Avengers.txt                                                                                                                                                                                                                        
+Avengers Assembles
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi Avengers.txt                                                                                                                                                                                                                         
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Avengers.txt
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   Avengers.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add Avengers.txt                                                                                                                                                                                                                    
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Avengers.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat Avengers.txt
+Avengers Assembles......!
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git fsck --lost-found
+Checking ref database: 100% (1/1), done.
+Checking object directories: 100% (256/256), done.
+notice: HEAD points to an unborn branch (master)
+notice: No default references
+dangling blob e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+dangling blob 8a48a140364dbcec1e7cb6080ecd596675912a5a
+dangling blob af98ba4ee1ff5e71dff98ca68457696a9621a42d
+dangling blob 72e998f6bd7af0f6f502f48adca2b00bd9b292c3
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git cat-file -p 72e998f6bd7af0f6f502f48adca2b00bd9b292c3                                                                                                                                                                                
+Avengers Assembles
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git cat-file -p 72e998f6bd7af0f6f502f48adca2b00bd9b292c3 > Avengers.txt                                                                                                                                                                 
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Avengers.txt
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   Avengers.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add Avengers.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Avengers.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat Avengers.txt
+Avengers Assembles
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man.....!
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git cat-file -p af98ba4ee1ff5e71dff98ca68457696a9621a42d
+I am Iron Man
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git cat-file -p af98ba4ee1ff5e71dff98ca68457696a9621a42d > tony.txt                                                                                                                                                                     
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git statu                                                                                                                                                                                                                               
+git: 'statu' is not a git command. See 'git --help'.
+
+The most similar commands are
+        status
+        stage
+        stash
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Avengers.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Avengers.txt
+        new file:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git commit -m "Avengers has been commited"                                                                                                                                                                                            
+[master (root-commit) a1a4cc4] Avengers has been commited
+ 2 files changed, 2 insertions(+)
+ create mode 100644 Avengers.txt
+ create mode 100644 tony.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+nothing to commit, working tree clean
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git log                                                                                                                                                                                                                                 
+commit a1a4cc473ee90c0027d137130db6abe4e8dcb098 (HEAD -> master)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:32:31 2026 +0530
+
+    Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi tony.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man
+Love u 3000
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   tony.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git restore tony.txt                                                                                                                                                                                                                    
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt
+I am Iron Man
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi tony.txt                                                                                                                                                                                                                             
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt
+I am Iron Man
+Love u 3000
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   tony.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git restore --staged tony.txt                                                                                                                                                                                                           
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt
+I am Iron Man
+Love u 3000
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   tony.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git restore tony.txt                                                                                                                                                                                                                    
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                  
+I am Iron Man
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi tony.txt                                                                                                                                                                                                                             
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man
+Love u 3000
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   tony.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git commit -m "Tony byeeee....!"                                                                                                                                                                                                        
+[master cbb4a7c] Tony byeeee....!
+ 1 file changed, 1 insertion(+)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git staus
+git: 'staus' is not a git command. See 'git --help'.
+
+The most similar command is
+        status
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+nothing to commit, working tree clean
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git log
+commit cbb4a7cc7b5dd2c09447d15770817e61ba19cd7e (HEAD -> master)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:38:22 2026 +0530
+
+    Tony byeeee....!
+
+commit a1a4cc473ee90c0027d137130db6abe4e8dcb098
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:32:31 2026 +0530
+
+    Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout a1a4cc473ee90c0027d137130db6abe4e8dcb098 -- tony.txt                                                                                                                                                                       
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git log                                                                                                                                                                                                                                 
+commit cbb4a7cc7b5dd2c09447d15770817e61ba19cd7e (HEAD -> master)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:38:22 2026 +0530
+
+    Tony byeeee....!
+
+commit a1a4cc473ee90c0027d137130db6abe4e8dcb098
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:32:31 2026 +0530
+
+    Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt
+I am Iron Man
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git restore --staged tony.txt                                                                                                                                                                                                           
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   tony.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git restore tony.txt                                                                                                                                                                                                                    
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                  
+I am Iron Man
+Love u 3000
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout a1a4cc473ee90c0027d137130db6abe4e8dcb098 -- tony.txt                                                                                                                                                                       
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   tony.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git commit -m "I am coming back, mate"
+[master 5feb364] I am coming back, mate
+ 1 file changed, 1 deletion(-)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git log                                                                                                                                                                                                                                 
+commit 5feb3643578814f2f6846db6255e85f72f7f8b47 (HEAD -> master)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:45:25 2026 +0530
+
+    I am coming back, mate
+
+commit cbb4a7cc7b5dd2c09447d15770817e61ba19cd7e
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:38:22 2026 +0530
+
+    Tony byeeee....!
+
+commit a1a4cc473ee90c0027d137130db6abe4e8dcb098
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:32:31 2026 +0530
+
+    Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git reflog                                                                                                                                                                                                                              
+5feb364 (HEAD -> master) HEAD@{0}: commit: I am coming back, mate
+cbb4a7c HEAD@{1}: commit: Tony byeeee....!
+a1a4cc4 HEAD@{2}: commit (initial): Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ rm -rf Avengers.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git staus
+git: 'staus' is not a git command. See 'git --help'.
+
+The most similar command is
+        status
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    Avengers.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        deleted:    Avengers.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git commit -m "Avengers are destroyed.....!"
+[master a675549] Avengers are destroyed.....!
+ 1 file changed, 1 deletion(-)
+ delete mode 100644 Avengers.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git log
+commit a675549a0dc81e4f1c37fe661c21a71829146600 (HEAD -> master)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:49:11 2026 +0530
+
+    Avengers are destroyed.....!
+
+commit 5feb3643578814f2f6846db6255e85f72f7f8b47
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:45:25 2026 +0530
+
+    I am coming back, mate
+
+commit cbb4a7cc7b5dd2c09447d15770817e61ba19cd7e
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:38:22 2026 +0530
+
+    Tony byeeee....!
+
+commit a1a4cc473ee90c0027d137130db6abe4e8dcb098
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:32:31 2026 +0530
+
+    Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout a1a4cc473ee90c0027d137130db6abe4e8dcb098 -- Avengers.txt                                                                                                                                                                   
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   Avengers.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat Avengers.txt
+Avengers Assembles
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ rm -rf Avengers.txt                                                                                                                                                                                                                     
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git commit -m "Avengers destroyed again"                                                                                                                                                                                                
+On branch master
+nothing to commit, working tree clean
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git log
+commit a675549a0dc81e4f1c37fe661c21a71829146600 (HEAD -> master)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:49:11 2026 +0530
+
+    Avengers are destroyed.....!
+
+commit 5feb3643578814f2f6846db6255e85f72f7f8b47
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:45:25 2026 +0530
+
+    I am coming back, mate
+
+commit cbb4a7cc7b5dd2c09447d15770817e61ba19cd7e
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:38:22 2026 +0530
+
+    Tony byeeee....!
+
+commit a1a4cc473ee90c0027d137130db6abe4e8dcb098
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:32:31 2026 +0530
+
+    Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+nothing to commit, working tree clean
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+nothing to commit, working tree clean
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git log                                                                                                                                                                                                                                 
+commit a675549a0dc81e4f1c37fe661c21a71829146600 (HEAD -> master)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:49:11 2026 +0530
+
+    Avengers are destroyed.....!
+
+commit 5feb3643578814f2f6846db6255e85f72f7f8b47
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:45:25 2026 +0530
+
+    I am coming back, mate
+
+commit cbb4a7cc7b5dd2c09447d15770817e61ba19cd7e
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:38:22 2026 +0530
+
+    Tony byeeee....!
+
+commit a1a4cc473ee90c0027d137130db6abe4e8dcb098
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:32:31 2026 +0530
+
+    Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git reset --mixed 5feb3643578814f2f6846db6255e85f72f7f8b47
+Unstaged changes after reset:
+D       Avengers.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    Avengers.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi Loki.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat Loki.txt
+I am burdened with a glorious purpose
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ ls                                                                                                                                                                                                                                      
+Loki.txt  tony.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    Avengers.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        Loki.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        deleted:    Avengers.txt
+        new file:   Loki.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git stash                                                                                                                                                                                                                               
+Saved working directory and index state WIP on master: 5feb364 I am coming back, mate
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ ls                                                                                                                                                                                                                                      
+Avengers.txt  tony.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git stash pop                                                                                                                                                                                                                           
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   Loki.txt
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    Avengers.txt
+
+Dropped refs/stash@{0} (92821b5ff6e10bbfae337222aec0ee7d3cc4acc6)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ ls                                                                                                                                                                                                                                      
+Loki.txt  tony.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        deleted:    Avengers.txt
+        new file:   Loki.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git stash                                                                                                                                                                                                                               
+Saved working directory and index state WIP on master: 5feb364 I am coming back, mate
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ ls                                                                                                                                                                                                                                      
+Avengers.txt  tony.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git stash clear                                                                                                                                                                                                                         
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+nothing to commit, working tree clean
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git stash list                                                                                                                                                                                                                          
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git reflog                                                                                                                                                                                                                              
+5feb364 (HEAD -> master) HEAD@{0}: reset: moving to HEAD
+5feb364 (HEAD -> master) HEAD@{1}: reset: moving to HEAD
+5feb364 (HEAD -> master) HEAD@{2}: reset: moving to 5feb3643578814f2f6846db6255e85f72f7f8b47
+a675549 HEAD@{3}: commit: Avengers are destroyed.....!
+5feb364 (HEAD -> master) HEAD@{4}: commit: I am coming back, mate
+cbb4a7c HEAD@{5}: commit: Tony byeeee....!
+a1a4cc4 HEAD@{6}: commit (initial): Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git remote add origin https://github.com/sarthakkhomane/Marvel.git
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git remote -v                                                                                                                                                                                                                           
+origin  https://github.com/sarthakkhomane/Marvel.git (fetch)
+origin  https://github.com/sarthakkhomane/Marvel.git (push)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master                                                                                                                                                                                                                  
+Username for 'https://github.com': khomanesarthak5@gmail.com
+Password for 'https://khomanesarthak5%40gmail.com@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/sarthakkhomane/Marvel.git/'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master                                                                                                                                                                                                                  
+Username for 'https://github.com': sarthak khomane
+Password for 'https://sarthak%20khomane@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/sarthakkhomane/Marvel.git/'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master                                                                                                                                                                                                                  
+Username for 'https://github.com': sarthakkhomane
+Password for 'https://sarthakkhomane@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/sarthakkhomane/Marvel.git/'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master                                                                                                                                                                                                                  
+Username for 'https://github.com': sarthakkhomane
+Password for 'https://sarthakkhomane@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/sarthakkhomane/Marvel.git/'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master                                                                                                                                                                                                                  
+Username for 'https://github.com': sarthakkhomane
+Password for 'https://sarthakkhomane@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/sarthakkhomane/Marvel.git/'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master                                                                                                                                                                                                                  
+Username for 'https://github.com': sarthakkhomane
+Password for 'https://sarthakkhomane@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/sarthakkhomane/Marvel.git/'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master                                                                                                                                                                                                                  
+Username for 'https://github.com': khomanesarthak5@gmail.com
+Password for 'https://khomanesarthak5%40gmail.com@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/sarthakkhomane/Marvel.git/'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master                                                                                                                                                                                                                  
+Username for 'https://github.com': sarthakkhomane
+Password for 'https://sarthakkhomane@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/sarthakkhomane/Marvel.git/'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git remote add origin https://github.com/exploit202/Marvel.git
+error: remote origin already exists.
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master
+Username for 'https://github.com': exploit202
+Password for 'https://exploit202@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/sarthakkhomane/Marvel.git/'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git remote remove origin                                                                                                                                                                                                                
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git remote -v                                                                                                                                                                                                                           
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git remote add origin https://github.com/exploit202/Marvel.git                                                                                                                                                                          
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git remote -v                                                                                                                                                                                                                           
+origin  https://github.com/exploit202/Marvel.git (fetch)
+origin  https://github.com/exploit202/Marvel.git (push)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master
+Username for 'https://github.com': exploit202
+Password for 'https://exploit202@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/exploit202/Marvel.git/'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin main                                                                                                                                                                                                                    
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/exploit202/Marvel.git'
+                                                                                                                                                                                                                                            
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git remote remove origin
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git remote -v
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git remote add origin https://github.com/sarthakkhomane/Marvel.git                                                                                                                                                                      
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git remote -v                                                                                                                                                                                                                           
+origin  https://github.com/sarthakkhomane/Marvel.git (fetch)
+origin  https://github.com/sarthakkhomane/Marvel.git (push)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master
+Username for 'https://github.com': sarthakkhomane
+Password for 'https://sarthakkhomane@github.com': 
+remote: Permission to sarthakkhomane/Marvel.git denied to sarthakkhomane.
+fatal: unable to access 'https://github.com/sarthakkhomane/Marvel.git/': The requested URL returned error: 403
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master                                                                                                                                                                                                                  
+Username for 'https://github.com': sarthakkhomane
+Password for 'https://sarthakkhomane@github.com': 
+Enumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (5/5), done.
+Writing objects: 100% (8/8), 680 bytes | 680.00 KiB/s, done.
+Total 8 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), done.
+To https://github.com/sarthakkhomane/Marvel.git
+ * [new branch]      master -> master
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+nothing to commit, working tree clean
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ touch Loki.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi Loki.txt                                                                                                                                                                                                                             
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        Loki.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ touch rocket.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi rocket.txt                                                                                                                                                                                                                           
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        Loki.txt
+        rocket.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   Loki.txt
+        new file:   rocket.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git commit -m "Genius Avengers"                                                                                                                                                                                                        
+[master 6ea6b86] Genius Avengers
+ 2 files changed, 2 insertions(+)
+ create mode 100644 Loki.txt
+ create mode 100644 rocket.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git log                                                                                                                                                                                                                                 
+commit 6ea6b868a9d91a6a88bac4ec4fc4b8a83a921c2b (HEAD -> master)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 12:53:16 2026 +0530
+
+    Genius Avengers
+
+commit 5feb3643578814f2f6846db6255e85f72f7f8b47 (origin/master)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:45:25 2026 +0530
+
+    I am coming back, mate
+
+commit cbb4a7cc7b5dd2c09447d15770817e61ba19cd7e
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:38:22 2026 +0530
+
+    Tony byeeee....!
+
+commit a1a4cc473ee90c0027d137130db6abe4e8dcb098
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:32:31 2026 +0530
+
+    Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master
+Username for 'https://github.com': sart^[`^[^C
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git config --global credential.helper store                                                                                                                                                                                             
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master                                                                                                                                                                                             
+Username for 'https://github.com': sarthakkhomane
+Password for 'https://sarthakkhomane@github.com': 
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 439 bytes | 439.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/sarthakkhomane/Marvel.git
+   5feb364..6ea6b86  master -> master
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git branch sony
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git branch                                                                                                                                                                                                                              
+* master
+  sony
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout sony                                                                                                                                                                                                                       
+Switched to branch 'sony'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ ls                                                                                                                                                                                                                                      
+Avengers.txt  Loki.txt  rocket.txt  tony.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git branch                                                                                                                                                                                                                              
+  master
+* sony
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi spiderman.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat spiderman                                                                                                                                                                                                                           
+cat: spiderman: No such file or directory
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat spiderman.txt                                                                                                                                                                                                                       
+Hi, I am Peter Parker
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch sony
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        spiderman.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout master                                                                                                                                                                                                                     
+Switched to branch 'master'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        spiderman.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout sony                                                                                                                                                                                                                       
+Switched to branch 'sony'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status
+On branch sony
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        spiderman.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status
+On branch sony
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   spiderman.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout master                                                                                                                                                                                                                     
+A       spiderman.txt
+Switched to branch 'master'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   spiderman.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout master                                                                                                                                                                                                                     
+A       spiderman.txt
+Already on 'master'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout sony                                                                                                                                                                                                                       
+A       spiderman.txt
+Switched to branch 'sony'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch sony
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   spiderman.txt
+
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git commit -m "Peter Parker arrives"                                                                                                                                                                                                    
+[sony 688d437] Peter Parker arrives
+ 1 file changed, 1 insertion(+)
+ create mode 100644 spiderman.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status
+On branch sony
+nothing to commit, working tree clean
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git log                                                                                                                                                                                                                                 
+commit 688d43738b5e7795ce11a5db6964de5bbf10cefa (HEAD -> sony)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 16:37:25 2026 +0530
+
+    Peter Parker arrives
+
+commit 6ea6b868a9d91a6a88bac4ec4fc4b8a83a921c2b (origin/master, master)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 12:53:16 2026 +0530
+
+    Genius Avengers
+
+commit 5feb3643578814f2f6846db6255e85f72f7f8b47
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:45:25 2026 +0530
+
+    I am coming back, mate
+
+commit cbb4a7cc7b5dd2c09447d15770817e61ba19cd7e
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:38:22 2026 +0530
+
+    Tony byeeee....!
+
+commit a1a4cc473ee90c0027d137130db6abe4e8dcb098
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:32:31 2026 +0530
+
+    Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout master                                                                                                                                                                                                                     
+Switched to branch 'master'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch master
+nothing to commit, working tree clean
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git log                                                                                                                                                                                                                                 
+commit 6ea6b868a9d91a6a88bac4ec4fc4b8a83a921c2b (HEAD -> master, origin/master)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 12:53:16 2026 +0530
+
+    Genius Avengers
+
+commit 5feb3643578814f2f6846db6255e85f72f7f8b47
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:45:25 2026 +0530
+
+    I am coming back, mate
+
+commit cbb4a7cc7b5dd2c09447d15770817e61ba19cd7e
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:38:22 2026 +0530
+
+    Tony byeeee....!
+
+commit a1a4cc473ee90c0027d137130db6abe4e8dcb098
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:32:31 2026 +0530
+
+    Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout sony
+Switched to branch 'sony'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin sony                                                                                                                                                                                                                    
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 305 bytes | 305.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'sony' on GitHub by visiting:
+remote:      https://github.com/sarthakkhomane/Marvel/pull/new/sony
+remote: 
+To https://github.com/sarthakkhomane/Marvel.git
+ * [new branch]      sony -> sony
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git branch
+  master
+* sony
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout master
+Switched to branch 'master'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout sony
+Switched to branch 'sony'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git pull origin master                                                                                                                                                                                                                  
+From https://github.com/sarthakkhomane/Marvel
+ * branch            master     -> FETCH_HEAD
+Already up to date.
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git branch                                                                                                                                                                                                                              
+  master
+* sony
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch sony
+nothing to commit, working tree clean
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git log                                                                                                                                                                                                                                 
+commit 688d43738b5e7795ce11a5db6964de5bbf10cefa (HEAD -> sony, origin/sony)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 16:37:25 2026 +0530
+
+    Peter Parker arrives
+
+commit 6ea6b868a9d91a6a88bac4ec4fc4b8a83a921c2b (origin/master, master)
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 12:53:16 2026 +0530
+
+    Genius Avengers
+
+commit 5feb3643578814f2f6846db6255e85f72f7f8b47
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:45:25 2026 +0530
+
+    I am coming back, mate
+
+commit cbb4a7cc7b5dd2c09447d15770817e61ba19cd7e
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:38:22 2026 +0530
+
+    Tony byeeee....!
+
+commit a1a4cc473ee90c0027d137130db6abe4e8dcb098
+Author: Sarthak Khomane <khomanesarthak5@gmail.com>
+Date:   Fri Jun 5 10:32:31 2026 +0530
+
+    Avengers has been commited
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout -b tony
+Switched to a new branch 'tony'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ vi tony.txt                                                                                                                                                                                                                             
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ cat tony.txt                                                                                                                                                                                                                            
+I am Iron Man
+things and stuffs made by me :
+        Arc reactor
+        Manmade vibranium metal
+        Iron suits 
+        Iron suits(uses nano technology)
+        suit that survive power of 6 infinity stones
+        One of the intelligent ai - Jarvis, Friday
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git status                                                                                                                                                                                                                              
+On branch tony
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   tony.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git add .                                                                                                                                                                                                                               
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git commit -m "Tony a genius person on world"                                                                                                                                                                                           
+[tony 1278549] Tony a genius person on world
+ 1 file changed, 7 insertions(+)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git branch                                                                                                                                                                                                                              
+  master
+  sony
+* tony
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin tony
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 430 bytes | 430.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'tony' on GitHub by visiting:
+remote:      https://github.com/sarthakkhomane/Marvel/pull/new/tony
+remote: 
+To https://github.com/sarthakkhomane/Marvel.git
+ * [new branch]      tony -> tony
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git checkout master                                                                                                                                                                                                                     
+Switched to branch 'master'
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git pull origin master                                                                                                                                                                                                                  
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 891 bytes | 891.00 KiB/s, done.
+From https://github.com/sarthakkhomane/Marvel
+ * branch            master     -> FETCH_HEAD
+   6ea6b86..6eb5bc5  master     -> origin/master
+Updating 6ea6b86..6eb5bc5
+Fast-forward
+ spiderman.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 spiderman.txt
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git merge tony                                                                                                                                                                                                                          
+Merge made by the 'ort' strategy.
+ tony.txt | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+┌──(Exploit㉿DESKTOP-NKQQ5NJ)-[~/Documents/Jarvis]
+└─$ git push origin master                                                                                                                                                                                                                  
+Enumerating objects: 1, done.
+Counting objects: 100% (1/1), done.
+Writing objects: 100% (1/1), 227 bytes | 227.00 KiB/s, done.
+Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/sarthakkhomane/Marvel.git
+   6eb5bc5..77ed582  master -> master
+
+
